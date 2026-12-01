@@ -7,11 +7,11 @@
 在终端显示 Codex 会话状态、上下文和额度。Homebrew 安装 Node.js，Codex CLI 由你单独安装。cmux 可用于自动分屏。
 
 ```sh
-brew tap jacegarage/tap && brew install jacegarage/tap/hjs-codex-hud
+brew install jacegarage/tap/hjs-codex-hud
 hjs-codex-hud preview --plain
 ```
 
-用 `brew update && brew upgrade jacegarage/tap/hjs-codex-hud` 更新。
+Homebrew 会自动添加该配方源。用 `brew update && brew upgrade jacegarage/tap/hjs-codex-hud` 更新。
 
 [项目说明](https://github.com/jacegarage/hjs-codex-hud) · [主题预览](https://jacegarage.github.io/hjs-codex-hud/) · [发行版本](https://github.com/jacegarage/hjs-codex-hud/releases)
 

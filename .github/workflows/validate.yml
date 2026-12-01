@@ -22,7 +22,6 @@ jobs:
     steps:
       - name: 从公开 tap 安装并试跑
         run: |
-          brew tap jacegarage/tap
           brew install jacegarage/tap/hjs-codex-hud
           brew test jacegarage/tap/hjs-codex-hud
           hjs-codex-hud preview --plain --columns 120

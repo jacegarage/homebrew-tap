@@ -1,0 +1,12 @@
+---
+title: Homebrew Tap 更新记录
+description: 记录配方、安装说明和验收流程的更新。
+created: 2026-12-02
+updated: 2026-12-02
+---
+
+# 更新记录
+
+| 日期 | 范围 | 更新 | 路径 | 远端执行 |
+| --- | --- | --- | --- | --- |
+| 2026-12-02 | 安装 | 用全名一条命令安装，验收也走该命令 | README.md、.github/workflows/validate.yml | 待推送 |
