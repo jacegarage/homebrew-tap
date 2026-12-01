@@ -9,4 +9,5 @@ updated: 2026-12-02
 
 | 日期 | 范围 | 更新 | 路径 | 远端执行 |
 | --- | --- | --- | --- | --- |
-| 2026-12-02 | 安装 | 用全名一条命令安装，验收也走该命令 | README.md、.github/workflows/validate.yml | 待推送 |
+| 2026-12-02 | 安装 | 用全名一条命令安装，验收也走该命令 | README.md、.github/workflows/validate.yml | 本次交付 |
+| 2026-12-02 | 配方 | 更新至 0.2.0，并验证公开包校验值 | Formula/hjs-codex-hud.rb | 本次交付 |
