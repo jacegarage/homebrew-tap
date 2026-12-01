@@ -1,0 +1,28 @@
+name: 验证 Homebrew 安装
+
+on:
+  push:
+    branches:
+      - hubery/main
+    paths:
+      - 'Formula/**'
+      - '.github/workflows/validate.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    runs-on: macos-15
+    timeout-minutes: 15
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: '1'
+      HOMEBREW_NO_ANALYTICS: '1'
+    steps:
+      - name: 从公开 tap 安装并试跑
+        run: |
+          brew tap jacegarage/tap
+          brew install jacegarage/tap/hjs-codex-hud
+          brew test jacegarage/tap/hjs-codex-hud
+          hjs-codex-hud preview --plain --columns 120
