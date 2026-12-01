@@ -24,6 +24,22 @@ jobs:
         run: |
           brew install jacegarage/tap/hjs-codex-hud
           brew test jacegarage/tap/hjs-codex-hud
-          hjs-codex-hud --version
-          hjs-codex-hud preview --plain --columns 120
-          hjs-codex-hud theme list | grep -F "橙柚薄荷"
+          cxhud --version
+          cxhud preview --plain --columns 120
+          cxhud theme list | grep -F "橙柚薄荷"
+      - name: 同名命令冲突时从安装目录运行
+        shell: bash
+        run: |
+          formula=jacegarage/tap/hjs-codex-hud
+          brew unlink "$formula"
+          occupied="$(brew --prefix)/bin/cxhud"
+          test ! -e "$occupied" && test ! -L "$occupied"
+          printf '%s\n' '#!/bin/sh' 'echo existing-command' > "$occupied"
+          chmod +x "$occupied"
+          trap 'rm -f "$occupied"' EXIT
+          if brew link "$formula"; then
+            printf '%s\n' 'Expected a Homebrew link conflict.' >&2
+            exit 1
+          fi
+          test "$("$occupied")" = existing-command
+          "$(brew --prefix "$formula")/bin/cxhud" preview --plain | grep -F '38.6k'

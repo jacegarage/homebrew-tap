@@ -8,10 +8,10 @@
 
 ```sh
 brew install jacegarage/tap/hjs-codex-hud
-hjs-codex-hud preview --plain
+cxhud preview --plain
 ```
 
-Homebrew 会自动添加该配方源。用 `brew update && brew upgrade jacegarage/tap/hjs-codex-hud` 更新。
+Homebrew 会自动添加该配方源。命令使用 `cxhud`。重名时可用 `brew install --skip-link jacegarage/tap/hjs-codex-hud`，再执行 `"$(brew --prefix jacegarage/tap/hjs-codex-hud)/bin/cxhud"`。用 `brew update && brew upgrade jacegarage/tap/hjs-codex-hud` 更新。
 
 [项目说明](https://github.com/jacegarage/hjs-codex-hud) · [主题预览](https://jacegarage.github.io/hjs-codex-hud/) · [发行版本](https://github.com/jacegarage/hjs-codex-hud/releases)
 

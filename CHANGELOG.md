@@ -12,3 +12,4 @@ updated: 2026-12-02
 | 2026-12-02 | 安装 | 用全名一条命令安装，验收也走该命令 | README.md、.github/workflows/validate.yml | 本次交付 |
 | 2026-12-02 | 配方 | 更新至 0.2.0，并验证公开包校验值 | Formula/hjs-codex-hud.rb | 本次交付 |
 | 2026-12-02 | 配方 | 直接安装已经打包的程序和主题资源 | Formula/hjs-codex-hud.rb | 本次交付 |
+| 2026-12-02 | 配方 | 更新到 0.3.0，统一命令为 cxhud，并验证重名时的固定路径 | Formula/hjs-codex-hud.rb、README.md、.github/workflows/validate.yml | 本次交付 |
