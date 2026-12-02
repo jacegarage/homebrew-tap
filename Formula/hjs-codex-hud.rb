@@ -1,8 +1,8 @@
 class HjsCodexHud < Formula
   desc "Standalone terminal HUD for Codex CLI on macOS"
   homepage "https://github.com/jacegarage/hjs-codex-hud"
-  url "https://github.com/jacegarage/hjs-codex-hud/releases/download/v0.3.0-hubery/hjs-codex-hud-0.3.0.tgz"
-  sha256 "016a4027dffc087bf6a6cd304e5c5fe434d058583f3fb502c53ec7844e84f14b"
+  url "https://github.com/jacegarage/hjs-codex-hud/releases/download/v0.3.1-hubery/hjs-codex-hud-0.3.1.tgz"
+  sha256 "3e91e726afdd169d504693b62e03de84c8878899e001d8a9c0fe78bd45576531"
   license "MIT"
 
   depends_on :macos
