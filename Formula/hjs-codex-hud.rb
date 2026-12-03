@@ -1,8 +1,8 @@
 class HjsCodexHud < Formula
   desc "Standalone terminal HUD for Codex CLI on macOS"
   homepage "https://github.com/jacegarage/hjs-codex-hud"
-  url "https://github.com/jacegarage/hjs-codex-hud/releases/download/v0.3.1-hubery/hjs-codex-hud-0.3.1.tgz"
-  sha256 "3e91e726afdd169d504693b62e03de84c8878899e001d8a9c0fe78bd45576531"
+  url "https://github.com/jacegarage/hjs-codex-hud/releases/download/v0.3.2-hubery/hjs-codex-hud-0.3.2.tgz"
+  sha256 "3321f4013a4118f11e65b65998c6e9cd146066eee5be67894d571ff6e362813e"
   license "MIT"
 
   depends_on :macos
@@ -14,6 +14,7 @@ class HjsCodexHud < Formula
   end
 
   test do
+    assert_equal version.to_s, shell_output("#{bin}/cxhud --version").strip
     assert_match "38.6k", shell_output("#{bin}/cxhud preview --plain --columns 120")
   end
 end
